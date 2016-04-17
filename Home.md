@@ -54,3 +54,10 @@ result in an unusable left controller. To fix this, simply restart steamvr while
 - Joystick 		-> Touchpad
 - Trigger			-> Trigger
 
+## Troubleshooting
+
+- First always check the Steamvr log: c:\Program Files (x86)\Steam\logs\vrserver.txt. If you don't see driver_osvr labelled lines, then the driver isn't being loaded at all. When the driver is properly installed, you should see these line in the log:
+
+     > driver_osvr: ServerDriver_OSVR::Init() called.  
+     > Sun Apr 17 2016 08:19:18.578 - driver_osvr: Razer Hydra support enabled  
+     > Sun Apr 17 2016 08:19:18.641 - driver_osvr: ServerDriver_OSVR::GetTrackedDeviceCount(): Detected 2 tracked devices.  
