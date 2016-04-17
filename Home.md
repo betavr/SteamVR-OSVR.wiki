@@ -9,6 +9,10 @@
   - Modified trigger behaviour to mimic the Vive's dual action trigger
   - Remapped Button 1 to Touchpad button on the Vive
   - Binary snapshot: https://mega.nz/#!U041kT6a!QYd9PVUImFoClveUBRjZiq-P1QBAdTp0XAxTu7Mc-ns
+- v0.021 (16.04.17)
+  - Fixed missing comma causing json parse error in the included steamvr.vrsettings file.
+  - Binary snapshot: https://mega.nz/#!xt4mAASI!R3ecDmr_YP_pAeOdqbhtAhmgidifzqNOtl3tvH7y96E
+
 
 ## Installation
 
