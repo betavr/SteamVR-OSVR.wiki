@@ -12,6 +12,9 @@
 - v0.021 (16.04.17)
   - Fixed missing comma causing json parse error in the included steamvr.vrsettings file.
   - Binary snapshot: https://mega.nz/#!xt4mAASI!R3ecDmr_YP_pAeOdqbhtAhmgidifzqNOtl3tvH7y96E
+- v0.022 (16.04.18)
+  - Added some velocity and acceleration data to the pose. It is now possible to throw the stick to the robot doggie. :+1: 
+  - Binary snapshot: https://mega.nz/#!04BWRBrK!J0Z14bxR0nyhgZyHDASc0prTa2VJHKtfzMhIiNYoY3o
 
 
 ## Installation
