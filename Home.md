@@ -4,17 +4,17 @@
 
 - v0.01 (16.04.16)
   - Added support for the Razer Hydra
-  - Binary snapshot: https://mega.nz/#!8kw22Qhb!DQO0lIPQ2A_1BH3iGkgUSxXB5jK-eqAmof5QVOh9REk
+  - Download: https://mega.nz/#!8kw22Qhb!DQO0lIPQ2A_1BH3iGkgUSxXB5jK-eqAmof5QVOh9REk
 - v0.02 (16.04.17)
   - Modified trigger behaviour to mimic the Vive's dual action trigger
   - Remapped Button 1 to Touchpad button on the Vive
-  - Binary snapshot: https://mega.nz/#!U041kT6a!QYd9PVUImFoClveUBRjZiq-P1QBAdTp0XAxTu7Mc-ns
+  - Download: https://mega.nz/#!U041kT6a!QYd9PVUImFoClveUBRjZiq-P1QBAdTp0XAxTu7Mc-ns
 - v0.021 (16.04.17)
   - Fixed missing comma causing json parse error in the included steamvr.vrsettings file.
-  - Binary snapshot: https://mega.nz/#!xt4mAASI!R3ecDmr_YP_pAeOdqbhtAhmgidifzqNOtl3tvH7y96E
+  - Download: https://mega.nz/#!xt4mAASI!R3ecDmr_YP_pAeOdqbhtAhmgidifzqNOtl3tvH7y96E
 - v0.022 (16.04.18)
   - Added some velocity and acceleration data to the pose. It is now possible to play fetch with the robot doggie. :+1: 
-  - Binary snapshot: https://mega.nz/#!04BWRBrK!J0Z14bxR0nyhgZyHDASc0prTa2VJHKtfzMhIiNYoY3o
+  - Download: https://mega.nz/#!04BWRBrK!J0Z14bxR0nyhgZyHDASc0prTa2VJHKtfzMhIiNYoY3o
 
 
 ## Installation
