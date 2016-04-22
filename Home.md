@@ -1,5 +1,7 @@
 # Welcome to the SteamVR-OSVR controller driver wiki! 
 
+## Attention! This driver is now replaced by a Sixense SDK based implementation provided by Valve. For more information visit https://github.com/betavr/steamvr_driver_hydra/wiki.
+
 ## Changelog
 
 - v0.01 (16.04.16)
